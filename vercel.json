@@ -1,0 +1,185 @@
+{
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/services",
+      "destination": "/services.html"
+    },
+    {
+      "source": "/services/organic-seo",
+      "destination": "/services-organic-seo.html"
+    },
+    {
+      "source": "/services/ai-seo",
+      "destination": "/services-ai-seo.html"
+    },
+    {
+      "source": "/services/local-seo",
+      "destination": "/services-local-seo.html"
+    },
+    {
+      "source": "/services/link-building",
+      "destination": "/services-link-building.html"
+    },
+    {
+      "source": "/services/ecommerce-seo-dubai",
+      "destination": "/services-ecommerce-seo-dubai.html"
+    },
+    {
+      "source": "/services/peptide-seo-dubai",
+      "destination": "/services-peptide-seo-dubai.html"
+    },
+    {
+      "source": "/services/peptide-seo-canada",
+      "destination": "/services-peptide-seo-canada.html"
+    },
+    {
+      "source": "/niches",
+      "destination": "/niches.html"
+    },
+    {
+      "source": "/niches/cannabis-seo",
+      "destination": "/niches-cannabis-seo.html"
+    },
+    {
+      "source": "/niches/peptide-seo",
+      "destination": "/niches-peptide-seo.html"
+    },
+    {
+      "source": "/niches/law-seo",
+      "destination": "/niches-law-seo.html"
+    },
+    {
+      "source": "/blogs",
+      "destination": "/blogs.html"
+    },
+    {
+      "source": "/blogs/seo-for-small-businesses-in-uae",
+      "destination": "/blogs-seo-for-small-businesses-in-uae.html"
+    },
+    {
+      "source": "/blogs/peptide-seo-in-uae",
+      "destination": "/blogs-peptide-seo-in-uae.html"
+    },
+    {
+      "source": "/blogs/link-building-strategies",
+      "destination": "/blogs-link-building-strategies.html"
+    },
+    {
+      "source": "/blogs/link-building-for-ecommerce-in-uae",
+      "destination": "/blogs-link-building-for-ecommerce-in-uae.html"
+    },
+    {
+      "source": "/blogs/how-to-grow-cannabis-brand-organically",
+      "destination": "/blogs-how-to-grow-cannabis-brand-organically.html"
+    },
+    {
+      "source": "/case-studies",
+      "destination": "/case-studies.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html"
+    },
+    {
+      "source": "/services/",
+      "destination": "/services.html"
+    },
+    {
+      "source": "/services/organic-seo/",
+      "destination": "/services-organic-seo.html"
+    },
+    {
+      "source": "/services/ai-seo/",
+      "destination": "/services-ai-seo.html"
+    },
+    {
+      "source": "/services/local-seo/",
+      "destination": "/services-local-seo.html"
+    },
+    {
+      "source": "/services/link-building/",
+      "destination": "/services-link-building.html"
+    },
+    {
+      "source": "/services/ecommerce-seo-dubai/",
+      "destination": "/services-ecommerce-seo-dubai.html"
+    },
+    {
+      "source": "/services/peptide-seo-dubai/",
+      "destination": "/services-peptide-seo-dubai.html"
+    },
+    {
+      "source": "/services/peptide-seo-canada/",
+      "destination": "/services-peptide-seo-canada.html"
+    },
+    {
+      "source": "/niches/",
+      "destination": "/niches.html"
+    },
+    {
+      "source": "/niches/cannabis-seo/",
+      "destination": "/niches-cannabis-seo.html"
+    },
+    {
+      "source": "/niches/peptide-seo/",
+      "destination": "/niches-peptide-seo.html"
+    },
+    {
+      "source": "/niches/law-seo/",
+      "destination": "/niches-law-seo.html"
+    },
+    {
+      "source": "/blogs/",
+      "destination": "/blogs.html"
+    },
+    {
+      "source": "/blogs/seo-for-small-businesses-in-uae/",
+      "destination": "/blogs-seo-for-small-businesses-in-uae.html"
+    },
+    {
+      "source": "/blogs/peptide-seo-in-uae/",
+      "destination": "/blogs-peptide-seo-in-uae.html"
+    },
+    {
+      "source": "/blogs/link-building-strategies/",
+      "destination": "/blogs-link-building-strategies.html"
+    },
+    {
+      "source": "/blogs/link-building-for-ecommerce-in-uae/",
+      "destination": "/blogs-link-building-for-ecommerce-in-uae.html"
+    },
+    {
+      "source": "/blogs/how-to-grow-cannabis-brand-organically/",
+      "destination": "/blogs-how-to-grow-cannabis-brand-organically.html"
+    },
+    {
+      "source": "/case-studies/",
+      "destination": "/case-studies.html"
+    },
+    {
+      "source": "/contact/",
+      "destination": "/contact.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)\\.(png|jpg|jpeg|svg|ico|webmanifest)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/support.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    }
+  ]
+}

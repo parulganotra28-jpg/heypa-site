@@ -1,62 +1,51 @@
-heypa.net — production deploy bundle
+heypa.net — flat site bundle for GitHub upload
 Generated 2026-08-12
-Canonical host: https://heypa.net  (apex, no www)
+Canonical host: https://heypa.net (apex, no www)
 
-DEPLOY WITH ONE COMMAND
-From INSIDE this folder:
+WHY EVERYTHING IS IN ONE FLAT FOLDER
+GitHub's web uploader does not reliably accept folders, so this build has
+no folders at all — 49 files, all at the top level. Select them all and
+drag them in one go.
 
-    vercel link      (first time only)
-    vercel --prod
+URLs are still clean and nested. vercel.json rewrites them:
+  /services/organic-seo   ->  services-organic-seo.html
+  /niches/cannabis-seo    ->  niches-cannabis-seo.html
+  /blogs/peptide-seo-in-uae -> blogs-peptide-seo-in-uae.html
+Visitors and Google only ever see the clean URL.
 
-"vercel link" asks:
-  Set up ...?                  -> y
-  Which scope?                 -> your account
-  Link to existing project?    -> y
-  Existing project name?       -> deploy
+UPLOAD
+1. github.com/parulganotra28-jpg/heypa-site
+2. Add file > Upload files
+3. Select ALL 49 files inside this folder and drag them in
+4. Commit. Existing files are overwritten automatically.
 
-After linking once, every future update is just:  vercel --prod
+DELETE THE OLD STRAY FILES
+The earlier upload left files that are no longer used. Delete these from
+the repo if present: any folder named deploy, services, niches or blogs.
+The loose favicons and images are still correct — leave those.
 
-CHECK YOU ARE IN THE RIGHT FOLDER FIRST
-Run "ls". You must see index.html, services, niches, blogs, sitemap.xml
-listed directly. If you instead see a single folder named "deploy",
-run "cd deploy" first. Deploying from the wrong level is why an earlier
-attempt appeared to succeed but changed nothing.
+THEN CONNECT VERCEL
+Vercel > deploy project > Settings > Git > Connect Git Repository >
+heypa-site. Framework Preset: Other. Build Command: empty.
+Output Directory: empty.
+
+From then on: change files in GitHub -> heypa.net updates itself.
 
 VERIFY AFTER DEPLOY
   heypa.net/robots.txt                    loads
-  heypa.net/sitemap.xml                   loads, 21 urls, no www
+  heypa.net/sitemap.xml                   loads, 21 urls
   heypa.net/favicon.ico                   loads
-  heypa.net/services/peptide-seo-canada   does NOT 404
-  View source on that page: real copy present before any JS runs
+  heypa.net/services/peptide-seo-canada   loads, does NOT 404
+  View source there: real copy before any JS runs
 
-Then in Search Console submit https://heypa.net/sitemap.xml
+Then submit https://heypa.net/sitemap.xml in Search Console.
 
-WHAT IS HERE
-  21 HTML files, one per URL, each with its own title, meta description,
-  canonical and pre-rendered body copy. Google indexes them without
-  running JavaScript.
-
-  index.html                     /
-  services/index.html            + 7 service pages
-    organic-seo, ai-seo, local-seo, link-building,
-    ecommerce-seo-dubai, peptide-seo-dubai, peptide-seo-canada
-  niches/index.html              + cannabis-seo, peptide-seo, law-seo
-  blogs/index.html               + 5 posts
-  case-studies/index.html
-  contact/index.html
-  sitemap.xml, robots.txt, vercel.json
-  favicon.ico (real ICO: 16/32/48), favicon-16/32/48/96/144/192/512.png,
-  favicon.svg, apple-touch-icon.png, site.webmanifest
-  support.js, assets/
-
-TWO THINGS THAT MUST NOT CHANGE
-1. Do NOT add a catch-all rewrite to /index.html in vercel.json.
-   That made every URL serve identical HTML and blocked indexing.
-2. Do NOT deploy the single-file "Send to Vercel" bundle to this domain.
-   If the live site ever shows "Unpacking...", that is what happened:
-   it is one page with no sitemap and no robots.txt. Redeploy this folder.
-
-DOMAIN
-Apex heypa.net is canonical. Keep www.heypa.net as a redirect to it
-in Vercel > project > Settings > Domains. If you ever switch to www,
-the canonicals, sitemap and robots all have to be regenerated to match.
+CONTENTS
+  21 page files    index.html + 20 flat page files
+  vercel.json      the URL rewrite map — without this, subpages 404
+  sitemap.xml, robots.txt
+  support.js       app runtime — without this nothing renders
+  13 images        brand logos and blog images (blog images compressed
+                   from ~3 MB total down to ~250 KB)
+  favicons         favicon.ico (real ICO), 7 PNG sizes, SVG,
+                   apple-touch-icon, site.webmanifest
