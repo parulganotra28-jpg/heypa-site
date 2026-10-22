@@ -1,5 +1,12 @@
 {
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/blogs/seo-service-in-abu-dhabi",
+      "destination": "/services/seo-abu-dhabi",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/services",
@@ -30,6 +37,10 @@
       "destination": "/services-peptide-seo-dubai.html"
     },
     {
+      "source": "/services/seo-abu-dhabi",
+      "destination": "/services-seo-abu-dhabi.html"
+    },
+    {
       "source": "/services/peptide-seo-canada",
       "destination": "/services-peptide-seo-canada.html"
     },
@@ -52,6 +63,14 @@
     {
       "source": "/blogs",
       "destination": "/blogs.html"
+    },
+    {
+      "source": "/blogs/electrician-seo-guide",
+      "destination": "/blogs-electrician-seo-guide.html"
+    },
+    {
+      "source": "/blogs/med-spa-seo-guide",
+      "destination": "/blogs-med-spa-seo-guide.html"
     },
     {
       "source": "/blogs/seo-for-small-businesses-in-uae",
@@ -82,6 +101,10 @@
       "destination": "/contact.html"
     },
     {
+      "source": "/about",
+      "destination": "/about.html"
+    },
+    {
       "source": "/services/",
       "destination": "/services.html"
     },
@@ -110,6 +133,10 @@
       "destination": "/services-peptide-seo-dubai.html"
     },
     {
+      "source": "/services/seo-abu-dhabi/",
+      "destination": "/services-seo-abu-dhabi.html"
+    },
+    {
       "source": "/services/peptide-seo-canada/",
       "destination": "/services-peptide-seo-canada.html"
     },
@@ -132,6 +159,14 @@
     {
       "source": "/blogs/",
       "destination": "/blogs.html"
+    },
+    {
+      "source": "/blogs/electrician-seo-guide/",
+      "destination": "/blogs-electrician-seo-guide.html"
+    },
+    {
+      "source": "/blogs/med-spa-seo-guide/",
+      "destination": "/blogs-med-spa-seo-guide.html"
     },
     {
       "source": "/blogs/seo-for-small-businesses-in-uae/",
@@ -160,6 +195,10 @@
     {
       "source": "/contact/",
       "destination": "/contact.html"
+    },
+    {
+      "source": "/about/",
+      "destination": "/about.html"
     }
   ],
   "headers": [
